@@ -21,4 +21,4 @@ Si vous souhaitez d'OS mais que vous ne pensez pas etre en mesure de la faire, n
 
 Voici la méthode détaillé pour les plus expérimentés:
 
-_/!\ Granit. ne saurait pas être tenu responsable en cas de perte de données ou de dommage causé par cette manipulation. /!\_
+__/!\ Granit. ne saurait pas être tenu responsable en cas de perte de données ou de dommage causé par cette manipulation. /!\__
