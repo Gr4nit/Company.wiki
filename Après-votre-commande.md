@@ -1,7 +1,3 @@
-# Bienvenue cher client Granit. 
-Vous trouverez ici toutes les réponses à vos questions
-
-Si besoin n'hésitez pas à contacter notre service client -> contact.granit@swissnet.com
 # Comment changer de launcher ?
 1. Rendez-vous dans les parametres de votre smartphone 
 2. Ouvrez le volet "Applications"
